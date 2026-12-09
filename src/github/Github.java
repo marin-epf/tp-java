@@ -15,6 +15,8 @@ public class Github {
      */
     public static void main(String[] args) {
         System.out.println("Projet TP Java");
+        System.out.println("3+3=" + (3 + 3));
+        
     }
    
 }
