@@ -17,9 +17,15 @@ public class Github {
         System.out.println("Projet TP Java");
         System.out.println("3+3=" + (3 + 3));
         afficherBienvenue("Marin");
+        System.out.println("Somme 10 + 15 = " + additionner(10, 15));
         
     }
    public static void afficherBienvenue(String nom) {
         System.out.println("Bienvenue " + nom + " sur le TP Java !");
-}
+    }
+   
+   
+   public static int additionner(int a, int b) {
+    return a + b;
+    }
 }
